@@ -21,6 +21,911 @@
       "source": "/categories/:path*",
       "destination": "/guides/",
       "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/named-deliverable-inventory/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/planning-meeting-scope/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/written-recommendation-format/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/implementation-exclusions/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/return-preparation-boundary/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/client-record-obligations/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/revision-policy-comparison/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/acceptance-criteria-wording/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/final-engagement-match/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-proposal-deliverable-boundaries/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/recurring-task-inventory/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/meeting-cadence-commitment/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/response-time-wording/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/included-entity-count/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/annual-return-inclusion/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/out-of-scope-rate-schedule/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/renewal-change-notice/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/cancellation-conditions/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/first-year-total-comparison/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-recurring-fee-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/projection-baseline-definition/",
+      "destination": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/income-assumption-sources/",
+      "destination": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/deduction-eligibility-inputs/",
+      "destination": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/state-treatment-assumptions/",
+      "destination": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/implementation-cost-inclusion/",
+      "destination": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/deduction-versus-savings-distinction/",
+      "destination": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/unusable-deduction-treatment/",
+      "destination": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/sensitivity-range-explanation/",
+      "destination": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/updated-written-estimate/",
+      "destination": "/proposal-lab/deep-dive/tax-projection-assumption-transparency/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/property-scope-definition/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/information-collection-method/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/source-cost-reconciliation/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/component-identification-detail/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/estimate-disclosure-policy/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/technical-review-process/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/report-correction-terms/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/preparer-coordination-scope/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/written-methodology-comparison/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-quote-methodology/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/support-service-definition/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/covered-report-period/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/workpaper-availability/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/representation-credentials/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/exam-notice-routing/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/additional-fee-triggers/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/provider-departure-contingency/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/response-timeline-wording/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/written-support-acceptance/",
+      "destination": "/proposal-lab/deep-dive/cost-segregation-audit-support-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/amended-return-engagement-scope/covered-tax-year-list/",
+      "destination": "/proposal-lab/deep-dive/amended-return-engagement-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/amended-return-engagement-scope/entity-and-tax-id-count/",
+      "destination": "/proposal-lab/deep-dive/amended-return-engagement-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/amended-return-engagement-scope/federal-return-inclusion/",
+      "destination": "/proposal-lab/deep-dive/amended-return-engagement-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/amended-return-engagement-scope/state-return-inclusion/",
+      "destination": "/proposal-lab/deep-dive/amended-return-engagement-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/amended-return-engagement-scope/issue-research-boundary/",
+      "destination": "/proposal-lab/deep-dive/amended-return-engagement-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/amended-return-engagement-scope/client-document-duties/",
+      "destination": "/proposal-lab/deep-dive/amended-return-engagement-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/amended-return-engagement-scope/signing-and-filing-steps/",
+      "destination": "/proposal-lab/deep-dive/amended-return-engagement-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/amended-return-engagement-scope/agency-follow-up-terms/",
+      "destination": "/proposal-lab/deep-dive/amended-return-engagement-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/amended-return-engagement-scope/final-lookback-price-schedule/",
+      "destination": "/proposal-lab/deep-dive/amended-return-engagement-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/form-3115-coordination-scope/study-deliverable-boundary/",
+      "destination": "/proposal-lab/deep-dive/form-3115-coordination-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/form-3115-coordination-scope/prior-history-review-owner/",
+      "destination": "/proposal-lab/deep-dive/form-3115-coordination-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/form-3115-coordination-scope/procedure-determination-owner/",
+      "destination": "/proposal-lab/deep-dive/form-3115-coordination-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/form-3115-coordination-scope/form-preparation-inclusion/",
+      "destination": "/proposal-lab/deep-dive/form-3115-coordination-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/form-3115-coordination-scope/supporting-statement-responsibility/",
+      "destination": "/proposal-lab/deep-dive/form-3115-coordination-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/form-3115-coordination-scope/filing-deadline-coordination/",
+      "destination": "/proposal-lab/deep-dive/form-3115-coordination-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/form-3115-coordination-scope/state-adjustment-review/",
+      "destination": "/proposal-lab/deep-dive/form-3115-coordination-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/form-3115-coordination-scope/implementation-confirmation-evidence/",
+      "destination": "/proposal-lab/deep-dive/form-3115-coordination-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/form-3115-coordination-scope/separate-engagement-pricing/",
+      "destination": "/proposal-lab/deep-dive/form-3115-coordination-scope/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/opening-balance-evidence/",
+      "destination": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/prior-return-comparison/",
+      "destination": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/bank-reconciliation-scope/",
+      "destination": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/credit-card-reconciliation/",
+      "destination": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/loan-account-treatment/",
+      "destination": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/fixed-asset-review-boundary/",
+      "destination": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/owner-equity-review/",
+      "destination": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/unresolved-item-reporting/",
+      "destination": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/preparer-adjustment-approval/",
+      "destination": "/proposal-lab/deep-dive/bookkeeping-cleanup-opening-balances/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/affected-period-inventory/",
+      "destination": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/correction-diagnosis-owner/",
+      "destination": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/payroll-data-access/",
+      "destination": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/approval-responsibility/",
+      "destination": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/amended-form-inclusion/",
+      "destination": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/state-correction-boundary/",
+      "destination": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/employee-communication-duty/",
+      "destination": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/filing-confirmation-evidence/",
+      "destination": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/agency-notice-support/",
+      "destination": "/proposal-lab/deep-dive/payroll-correction-vendor-responsibility/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/retirement-planning-provider-roles/plan-design-responsibility/",
+      "destination": "/proposal-lab/deep-dive/retirement-planning-provider-roles/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/retirement-planning-provider-roles/employee-census-analysis/",
+      "destination": "/proposal-lab/deep-dive/retirement-planning-provider-roles/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/retirement-planning-provider-roles/administrator-engagement-inclusion/",
+      "destination": "/proposal-lab/deep-dive/retirement-planning-provider-roles/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/retirement-planning-provider-roles/contribution-calculation-owner/",
+      "destination": "/proposal-lab/deep-dive/retirement-planning-provider-roles/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/retirement-planning-provider-roles/funding-instruction-scope/",
+      "destination": "/proposal-lab/deep-dive/retirement-planning-provider-roles/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/retirement-planning-provider-roles/tax-deduction-review-owner/",
+      "destination": "/proposal-lab/deep-dive/retirement-planning-provider-roles/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/retirement-planning-provider-roles/investment-advice-boundary/",
+      "destination": "/proposal-lab/deep-dive/retirement-planning-provider-roles/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/retirement-planning-provider-roles/annual-administration-fees/",
+      "destination": "/proposal-lab/deep-dive/retirement-planning-provider-roles/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/retirement-planning-provider-roles/provider-coordination-schedule/",
+      "destination": "/proposal-lab/deep-dive/retirement-planning-provider-roles/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/legal-entity-inventory/",
+      "destination": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/tax-classification-map/",
+      "destination": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/owner-coverage-list/",
+      "destination": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/return-count-definition/",
+      "destination": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/related-party-work-scope/",
+      "destination": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/new-entity-fee-policy/",
+      "destination": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/separate-state-inclusion/",
+      "destination": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/implementation-responsibility-map/",
+      "destination": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/signed-coverage-schedule/",
+      "destination": "/proposal-lab/deep-dive/multi-entity-advisory-quote-coverage/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/state-tax-work-exclusions/operating-location-inventory/",
+      "destination": "/proposal-lab/deep-dive/state-tax-work-exclusions/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/state-tax-work-exclusions/worker-state-evidence/",
+      "destination": "/proposal-lab/deep-dive/state-tax-work-exclusions/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/state-tax-work-exclusions/customer-activity-summary/",
+      "destination": "/proposal-lab/deep-dive/state-tax-work-exclusions/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/state-tax-work-exclusions/state-return-coverage/",
+      "destination": "/proposal-lab/deep-dive/state-tax-work-exclusions/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/state-tax-work-exclusions/nexus-analysis-inclusion/",
+      "destination": "/proposal-lab/deep-dive/state-tax-work-exclusions/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/state-tax-work-exclusions/election-service-inclusion/",
+      "destination": "/proposal-lab/deep-dive/state-tax-work-exclusions/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/state-tax-work-exclusions/registration-responsibility/",
+      "destination": "/proposal-lab/deep-dive/state-tax-work-exclusions/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/state-tax-work-exclusions/state-notice-support/",
+      "destination": "/proposal-lab/deep-dive/state-tax-work-exclusions/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/state-tax-work-exclusions/excluded-state-work-price/",
+      "destination": "/proposal-lab/deep-dive/state-tax-work-exclusions/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/implementation-responsibility-comparison/recommendation-task-register/",
+      "destination": "/proposal-lab/deep-dive/implementation-responsibility-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/implementation-responsibility-comparison/client-action-obligations/",
+      "destination": "/proposal-lab/deep-dive/implementation-responsibility-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/implementation-responsibility-comparison/provider-action-obligations/",
+      "destination": "/proposal-lab/deep-dive/implementation-responsibility-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/implementation-responsibility-comparison/third-party-coordination/",
+      "destination": "/proposal-lab/deep-dive/implementation-responsibility-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/implementation-responsibility-comparison/approval-checkpoints/",
+      "destination": "/proposal-lab/deep-dive/implementation-responsibility-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/implementation-responsibility-comparison/completion-evidence-definition/",
+      "destination": "/proposal-lab/deep-dive/implementation-responsibility-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/implementation-responsibility-comparison/deadline-escalation-process/",
+      "destination": "/proposal-lab/deep-dive/implementation-responsibility-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/implementation-responsibility-comparison/unfinished-work-treatment/",
+      "destination": "/proposal-lab/deep-dive/implementation-responsibility-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/implementation-responsibility-comparison/implementation-acceptance-record/",
+      "destination": "/proposal-lab/deep-dive/implementation-responsibility-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-response-standards/supported-contact-channels/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-response-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-response-standards/published-service-hours/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-response-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-response-standards/acknowledgement-target/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-response-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-response-standards/technical-answer-timeframe/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-response-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-response-standards/urgent-issue-definition/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-response-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-response-standards/named-escalation-role/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-response-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-response-standards/document-completeness-dependency/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-response-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-response-standards/vacation-coverage-wording/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-response-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-response-standards/written-response-commitment/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-response-standards/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-professional-credential-verification/named-professional-identification/",
+      "destination": "/proposal-lab/deep-dive/tax-professional-credential-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-professional-credential-verification/official-credential-lookup/",
+      "destination": "/proposal-lab/deep-dive/tax-professional-credential-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-professional-credential-verification/credential-jurisdiction/",
+      "destination": "/proposal-lab/deep-dive/tax-professional-credential-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-professional-credential-verification/return-signing-role/",
+      "destination": "/proposal-lab/deep-dive/tax-professional-credential-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-professional-credential-verification/technical-review-role/",
+      "destination": "/proposal-lab/deep-dive/tax-professional-credential-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-professional-credential-verification/representation-role/",
+      "destination": "/proposal-lab/deep-dive/tax-professional-credential-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-professional-credential-verification/subcontractor-disclosure/",
+      "destination": "/proposal-lab/deep-dive/tax-professional-credential-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-professional-credential-verification/credential-change-notification/",
+      "destination": "/proposal-lab/deep-dive/tax-professional-credential-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-professional-credential-verification/written-reviewer-assignment/",
+      "destination": "/proposal-lab/deep-dive/tax-professional-credential-verification/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/payment-schedule-wording/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/work-milestone-definition/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/earned-fee-conditions/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/refund-eligibility-criteria/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/cancellation-notice-process/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/automatic-renewal-wording/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/document-return-terms/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/dispute-resolution-provision/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/signed-term-comparison/",
+      "destination": "/proposal-lab/deep-dive/tax-advisory-refund-and-cancellation-terms/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/final-deliverable-ownership/",
+      "destination": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/source-document-return/",
+      "destination": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/portal-access-duration/",
+      "destination": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/export-format-availability/",
+      "destination": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/basis-schedule-inclusion/",
+      "destination": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/depreciation-schedule-inclusion/",
+      "destination": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/internal-workpaper-boundary/",
+      "destination": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/transition-assistance-fees/",
+      "destination": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/written-portability-commitment/",
+      "destination": "/proposal-lab/deep-dive/tax-report-ownership-and-portability/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/planning-deliverable-scope/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/federal-filing-inclusion/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/business-return-coverage/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/individual-return-coverage/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/state-filing-coverage/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/preparer-coordination-terms/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/year-end-handoff-package/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/recommendation-reconciliation/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/separate-service-total-price/",
+      "destination": "/proposal-lab/deep-dive/tax-planning-and-tax-preparation-separation/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/requested-completion-date/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/mandatory-input-checklist/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/input-receipt-cutoff/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/scope-confirmation-date/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/extension-decision-owner/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/incomplete-record-policy/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/client-approval-window/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/provider-acceptance-evidence/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/missed-dependency-escalation/",
+      "destination": "/proposal-lab/deep-dive/tax-adviser-deadline-readiness/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/covered-notice-types/",
+      "destination": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/covered-return-periods/",
+      "destination": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/initial-triage-inclusion/",
+      "destination": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/payment-reconciliation-scope/",
+      "destination": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/response-drafting-inclusion/",
+      "destination": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/representation-authorization/",
+      "destination": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/appeal-service-exclusion/",
+      "destination": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/additional-fees-and-limits/",
+      "destination": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/closure-evidence-commitment/",
+      "destination": "/proposal-lab/deep-dive/tax-notice-support-package-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/editorial-standards/",
+      "destination": "https://www.aetaxadvisors.com/editorial-policy/",
+      "permanent": true
     }
   ],
   "buildCommand": "node scripts/seo-production.cjs",
